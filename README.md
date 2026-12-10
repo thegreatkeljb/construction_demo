@@ -30,7 +30,7 @@ A modern and responsive website for Demo Builders that showcases its constructio
 1. Clone the repository.
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/thegreatkeljb/construction_demo.git
    ```
 
 2. Navigate to the project directory.
